@@ -19,16 +19,24 @@
     <div id="enter-ar-info" class="mdc-card demo-card">
       <!-- Starting an immersive WebXR session requires user interaction. Start the WebXR experience with a simple button. -->
       <a id="enter-ar" class="mdc-button mdc-button--raised mdc-button--accent">
-        Start augmented reality
+        Start Augmented Reality
       </a>
     </div>
     <div id="uiContainer">
       <div id="modelDescriptions" style="display:none;">
         <!-- Model descriptions will be dynamically inserted here -->
       </div>
-      
+      <div id="zoomControls">
+        <button id="zoomIn" class="round-button">
+            <img src="icons/zoomin.png" alt="Zoom In">
+        </button>
+        <button id="zoomOut" class="round-button">
+            <img src="icons/zoomout.png" alt="Zoom Out">
+        </button>
+    </div>
+    
       <button id="playSound" style="display: flex; justify-self: flex-end;align-self: flex-end;">
-        <img id="soundIcon" src="https://nahomane.github.io/ARSchool_DemoTemplate/icons/play.png">
+        <img id="soundIcon" src="icons/play.png">
       </button>
       
       <div id="carouselContainer">
